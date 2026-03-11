@@ -1,0 +1,5 @@
+{
+  "name": "Koperasi Digital Terpadu",
+  "description": "Sistem manajemen koperasi dengan integrasi 3 unit usaha (Wilco, Waserda, Kopikilo), pelacakan belanja anggota, dan perhitungan SHU otomatis.",
+  "requestFramePermissions": []
+}
